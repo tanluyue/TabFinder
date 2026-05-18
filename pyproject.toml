@@ -1,0 +1,16 @@
+[project]
+name = "tabfinder"
+version = "1.0.0"
+description = "Cross-browser tab search and management for macOS"
+requires-python = ">=3.10"
+dependencies = [
+    "pyobjc-framework-Cocoa>=10.0",
+    "pyobjc-framework-Quartz>=10.0",
+]
+
+[project.scripts]
+tabfinder = "tabfinder.__main__:main"
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"

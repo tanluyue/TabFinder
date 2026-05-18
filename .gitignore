@@ -1,5 +1,10 @@
 __pycache__/
 *.pyc
+*.egg-info/
+dist/
+build/
 .build/
 TabFinder.app/
 .DS_Store
+.venv/
+*.db
